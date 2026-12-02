@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en" class="rm">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Poke Lab — Christmas Special</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <clipPath id="rimClip" clipPathUnits="objectBoundingBox">
+    <rect x="0" y="0" width="1" height="0.39"/>
+    <ellipse cx="0.5" cy="0.39" rx="0.405" ry="0.185"/>
+  </clipPath>
+</svg>
+
+
+
+<nav aria-label="Main navigation" class="nav" id="nav">
+  <span class="logo serif">Poke Lab</span>
+  <a href="#intro" aria-label="Offer" data-sec="intro"><img data-a="nOrder" alt=""><span>Offer</span></a>
+  <a href="#build" aria-label="Build" data-sec="build"><img data-a="nBuild" alt=""><span>Build</span></a>
+  <a href="#bowls" aria-label="Our bowls" data-sec="bowls"><img data-a="nStory" alt=""><span>Our bowls</span></a>
+  <a href="#visit" aria-label="Visit" data-sec="visit"><img data-a="nVisit" alt=""><span>Visit</span></a>
+  <button class="cta" data-build type="button">Build my bowl</button>
+  <i class="progress" id="progress" aria-hidden="true"></i>
+</nav>
+
+<main>
+<!-- 1. Hero + pinned bridge into the customizer -->
+<section class="intro" id="intro" aria-labelledby="h1">
+  <div class="stage" id="stage">
+    <div class="layer bg-cream"></div>
+    <div class="layer bg-red" id="bgRed"></div>
+    <div class="layer snow" id="snowFar" aria-hidden="true"></div>
+    <div class="layer ribbon" id="ribbon" aria-hidden="true"><img class="band" data-a="gold-ribbon" alt=""></div>
+    <div class="layer snow" id="snowNear" aria-hidden="true"></div>
+    <div id="accents" aria-hidden="true"><img data-a="holly" alt=""><img data-a="bauble" alt=""></div>
+    <div class="copy" id="copy">
+      <span class="kicker after d0"><img data-a="star" alt="">Christmas Special</span>
+      <h1 id="h1" class="serif"><span class="line"><span>Buy one,</span></span><span class="line"><span>get one free.</span></span></h1>
+      <p class="sub after d1">Build your bowl in seconds. Bring a friend.</p>
+      <ul class="terms after d2">
+        <li class="ph">Offer dates: TBC</li>
+        <li class="ph">Qualifying bowls: TBC</li>
+        <li class="ph">How to redeem: TBC</li>
+      </ul>
+      <div class="after d3"><button class="cta light" data-build type="button">Build my bowl</button></div>
+    </div>
+    <div class="bridge-cap" id="bridgeCap" aria-hidden="true"><b class="serif">Now make it yours.</b><span>Pick a base, add toppings, watch it come together.</span></div>
+    <div class="hero-slot" id="heroSlot"><img data-a="bSalmonMango" alt="Salmon Mango poke bowl"></div>
+  </div>
+</section>
+
+<!-- 2. Build your bowl -->
+<section class="build" id="build" aria-labelledby="h2">
+  <div class="wrap">
+    <div class="builder">
+      <div class="preview" id="preview">
+        <div class="card"><div class="bowl-side" id="bowl" role="img" aria-label="Bowl preview"></div></div>
+      </div>
+      <div class="ctl" id="ctl">
+        <h2 id="h2" class="serif step">Build your bowl</h2>
+        <p class="helper step">Pick a base, add toppings, watch it come together.</p>
+        <div id="controls"></div>
+        <div class="panel step">
+          <ul class="list" id="list" aria-live="polite"></ul>
+          <div class="actions">
+            <button class="btn-icon primary" id="confirm" type="button"><img data-a="iConfirm" alt="">This is my bowl</button>
+            <button class="btn-icon" id="reset" type="button"><img data-a="iReset" alt="">Start over</button>
+          </div>
+          <div class="built" id="built" role="status"></div>
+          <p class="demo-note">Preview only. Ordering isn't part of this version.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Explore our bowls: pinned showpiece -->
+<section class="story" id="bowls" aria-labelledby="h3">
+  <div class="pin" id="pin">
+    <div class="texts" id="texts">
+      <div id="assemblyText">
+        <h2 id="h3" class="serif">Explore our bowls</h2>
+        <ol class="steps" id="steps">
+          <li class="serif">1. The base<span>Warm sushi rice, pressed by hand.</span></li>
+          <li class="serif">2. The fish<span>Salmon and ahi tuna, cut to order.</span></li>
+          <li class="serif">3. The toppings<span>Avocado, cucumber, mango, radish, carrot, edamame.</span></li>
+          <li class="serif">4. The dressing<span>A last drizzle, and it's ready.</span></li>
+        </ol>
+      </div>
+    </div>
+    <div class="visual" id="visual" aria-hidden="true">
+      <div class="glow" id="glow"></div>
+      <div class="scene" id="scene">
+        <img data-a="sBowl" alt="" style="width:100%;top:47.4%">
+        <img data-a="sBase" alt="" data-layer="0" style="width:88%;top:36%">
+        <img data-a="sFish" alt="" data-layer="1" style="width:74%;top:31%">
+        <img data-a="sToppings" alt="" data-layer="2" style="width:80%;top:var(--toppings-top,27%)">
+        <img data-a="sDressing" alt="" data-layer="3" style="width:62%;top:25%">
+      </div>
+    </div>
+    <ol class="dots" id="dots" aria-label="Story progress"></ol>
+  </div>
+  <div class="static-sigs" id="staticSigs"></div>
+</section>
+
+<!-- 4. Visit and contact -->
+<section class="visit" id="visit" aria-labelledby="h4">
+  <div class="wrap">
+    <div class="grid">
+      <div class="map" role="img" aria-label="Map placeholder with a pin at Poke Lab">
+        <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="400" height="260" fill="#ebe3cf"/>
+          <path d="M0 200 C90 170 160 230 260 190 S380 150 400 170 V260 H0Z" fill="#bcd6e0"/>
+          <rect x="40" y="30" width="90" height="60" rx="8" fill="#cfe0bf"/>
+          <g stroke="#fff" stroke-width="12" fill="none"><path d="M0 120H400"/><path d="M210 0V260"/><path d="M0 40 L400 80"/></g>
+          <g stroke="#fff" stroke-width="5" fill="none"><path d="M120 0V200"/><path d="M300 0V180"/><path d="M0 160H400"/></g>
+        </svg>
+        <img class="pin-icon" data-a="nVisit" alt="">
+        <span class="cap">Map placeholder · Lantern Lane (sample)</span>
+      </div>
+      <div>
+        <span class="sample stag">Sample details (prototype)</span>
+        <h2 id="h4" class="serif stag" style="margin-top:12px;transition-delay:.1s">Come say hi</h2>
+        <ul class="contact">
+          <li style="transition-delay:.2s"><strong>Poke Lab</strong><br>88 Lantern Lane, Riverside District <span class="ph" style="font-size:11px">sample</span></li>
+          <li style="transition-delay:.3s"><strong>Hours</strong><br>Mon–Fri 11:00–21:00 · Sat–Sun 11:00–22:00<br>Christmas Eve until 18:00 <span class="ph" style="font-size:11px">sample</span></li>
+          <li style="transition-delay:.4s"><button type="button" data-ev="tap_phone">(555) 010-2468</button> · <button type="button" data-ev="tap_email">hello@pokelab.example</button></li>
+          <li style="transition-delay:.5s"><button type="button" data-ev="tap_directions">Get directions</button></li>
+        </ul>
+        <div class="stag" style="transition-delay:.6s"><button class="cta" data-build type="button">Build my bowl</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><label><input id="rmToggle" type="checkbox"> Reduced motion</label> · Sample details for prototype. Offer terms pending confirmation.</footer>
+
+<div class="flyer" id="flyer" aria-hidden="true"><div class="tilt" id="tilt"><img data-a="bSalmonMango" alt=""></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+
+<script src="gsap.min.js"></script>
+<script src="ScrollTrigger.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
